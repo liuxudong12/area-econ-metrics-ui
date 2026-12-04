@@ -1,0 +1,6 @@
+# pnpm 11 用 allowBuilds 逐个放行需要跑 postinstall 的依赖。
+# 只放行 esbuild（vite 的转译器）和 vue-demi（pinia 的兼容层），
+# 其余依赖一律不执行安装脚本 —— 这是 pnpm 默认的供应链保护，不该为了省事全放开。
+allowBuilds:
+  esbuild: true
+  vue-demi: true
